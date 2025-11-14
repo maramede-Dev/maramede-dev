@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.js": "/static/js/main.3471d921.js",
+    "static/media/IMG_20210329_081749_814.jpg": "/static/media/IMG_20210329_081749_814.586dd8fda7a79d5e6497.jpg",
+    "static/media/lamaisonOrdinateur.PNG": "/static/media/lamaisonOrdinateur.6f0e1f4ce352cecd6924.PNG",
+    "index.html": "/index.html",
+    "main.3471d921.js.map": "/static/js/main.3471d921.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.3471d921.js"
+  ]
+}
