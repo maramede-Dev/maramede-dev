@@ -68,6 +68,13 @@ const FormInputSubmit = styled.input`
     margin-top: 30px;
     margin-bottom: 10px;
 `
+const ContactMobileWhatsapp = styled.p`
+  text-align: center;
+  color: #F5F5DC;
+`
+const WhatsappNumber = styled.b`
+color: #884DA7;
+`
 
 function ContactezNous(){
     const [email, setEmail] = useState("");
@@ -93,7 +100,11 @@ function ContactezNous(){
     };
     return(
         <ContactWrapper> 
-           <FormTitle>Parlons de votre projet</FormTitle>
+           <FormTitle>Contactez-nous</FormTitle>
+           <ContactMobileWhatsapp>
+            Vous pouvez nous rencontrer sur whatsapp: <WhatsappNumber>+257 62588547</WhatsappNumber>
+            <br/>Ou envoyez un email: 
+            </ContactMobileWhatsapp>
             <ContactForm onSubmit={handleSubmit}>
                 <FormNomEmail>
                     <FormColomn>

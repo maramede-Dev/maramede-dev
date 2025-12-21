@@ -1,10 +1,10 @@
 import { Link } from "react-router-dom";
 import styled from "styled-components";
 import { StyledLink } from "../../utils/style/Atoms";
-import DarkLogo from "../../Assets/dark-logo.png";
+import DarkLogo from "../../Assets/Logo_Maramede.png";
 
 const HomeLogo = styled.img`
-  height: 70px;
+  height: 50px;
   /* mobile */ 
    @media screen and (max-width: 700px){
     margin-bottom: 20px;

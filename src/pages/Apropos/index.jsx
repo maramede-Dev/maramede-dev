@@ -60,7 +60,7 @@ function Aprops(){
             </ParagrapheApropos>
             <TitleServices>Mes services</TitleServices>
                 <ListesServices>
-                    <ElementServices>Création des sites avec la téchnologie de React.js</ElementServices>
+                    <ElementServices>Création des sites avec les téchnologies de React.js et node.js</ElementServices>
                     <ElementServices>Création de sites vitrine (WordPress, HTML/CSS, etc.).</ElementServices>
                     <ElementServices>Optimisation pour mobiles</ElementServices>
                     <ElementServices>Design responsive (adapté à tous les écrans)</ElementServices>
@@ -68,7 +68,7 @@ function Aprops(){
                 </ListesServices>
                 <TitleH3>Pourquoi me choisir?</TitleH3>
                 <ListesServices>
-                    <ElementServices>Prix attractif : "Tarifs adaptés aux indépendants et TPE."</ElementServices>
+                    <ElementServices>Prix attractif : "Tarifs adaptés aux indépendants"</ElementServices>
                     <ElementServices>Service personnalisé : "Un suivi humain et personnalisé, contrairement aux agences impersonnelles."</ElementServices>
                     <ElementServices>Transparence : "Je vous explique chaque étape sans jargon technique."</ElementServices>
                 </ListesServices>

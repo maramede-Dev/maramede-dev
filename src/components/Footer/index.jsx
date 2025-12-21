@@ -1,6 +1,6 @@
 import styled from "styled-components";
 import { Link } from "react-router-dom";
-import DarkLogo from "../../Assets/dark-logo.png"
+import DarkLogo from "../../Assets/Logo_Maramede.png"
 import Twitter from "../../Assets/twitter.png"
 import Linkedin from "../../Assets/Linkedin.png"
 import Facebook from "../../Assets/facebook.png"
@@ -16,7 +16,7 @@ const FooterContainer = styled.footer`
 const Logo = styled.img`
     padding-right: 5px;
     padding-left: 5px;
-    height: 50px;
+    height: 30px;
     @media screen and (max-width: 768px){
         width: 90px;
         height: 40px;

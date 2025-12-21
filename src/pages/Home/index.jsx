@@ -85,7 +85,7 @@ function Home(){
           <StyledSubTitle1>Programmeur web, coté front-end et back-end</StyledSubTitle1>
           <StyledSubTitle2>
             Je construis les sites web dynamiques 
-            qui sont accessibles sur tous les appareils.
+            et accessibles sur tous les appareils.
           </StyledSubTitle2>
           <StyledLink to="/ContactezNous" $isFullLink>
           Contactez-Nous
